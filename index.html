@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Estates — Premium Real Estate Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Clean Real Estate Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <span class="logo-mark">◇</span> Aura Estates
+            </a>
+            <nav class="nav-links">
+                <a href="#properties">Properties</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:+61200000000" class="btn btn-secondary nav-phone">+61 2 8000 9000</a>
+                <a href="#contact" class="btn btn-primary">Book Valuation</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section with Search Filter -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Luxury Properties & Investments</span>
+                    <h1>Find your dream home in Australia's finest locations</h1>
+                    <p>Discover hand-picked premium residences, architectural masterpieces, and high-yield investment properties.</p>
+                </div>
+
+                <!-- Property Search Filter Widget -->
+                <div class="search-filter-card">
+                    <div class="filter-tabs">
+                        <button class="tab-btn active">Buy</button>
+                        <button class="tab-btn">Rent</button>
+                        <button class="tab-btn">Sold</button>
+                    </div>
+                    <form class="filter-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" placeholder="e.g. Sydney, Melbourne, Brisbane">
+                        </div>
+                        <div class="form-group">
+                            <label for="type">Property Type</label>
+                            <select id="type">
+                                <option value="">All Types</option>
+                                <option value="house">House / Villa</option>
+                                <option value="apartment">Luxury Apartment</option>
+                                <option value="penthouse">Penthouse</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="price">Price Range</label>
+                            <select id="price">
+                                <option value="">Any Price</option>
+                                <option value="1m">$1M - $2M</option>
+                                <option value="2m">$2M - $5M</option>
+                                <option value="5m">$5M+</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-search">
+                            <span>🔍 Search</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Properties Section -->
+        <section id="properties" class="properties-section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2>Featured Exclusive Listings</h2>
+                        <p>Explore our latest portfolio of high-end architectural homes.</p>
+                    </div>
+                    <a href="#" class="link-arrow">View All Properties &rarr;</a>
+                </div>
+
+                <div class="property-grid">
+                    <!-- Property Card 1 -->
+                    <article class="property-card">
+                        <div class="card-image">
+                            <span class="card-badge">For Sale</span>
+                            <div class="placeholder-img house-1"></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-price">$3,450,000 AUD</div>
+                            <h3 class="card-title">The Grand Coastal Residence</h3>
+                            <p class="card-location">📍 Point Piper, Sydney NSW</p>
+                            <div class="card-specs">
+                                <span>🛏 4 Beds</span>
+                                <span>🛁 3 Baths</span>
+                                <span>🚗 2 Cars</span>
+                                <span>📐 520 m²</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Property Card 2 -->
+                    <article class="property-card">
+                        <div class="card-image">
+                            <span class="card-badge">New Release</span>
+                            <div class="placeholder-img house-2"></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-price">$2,180,000 AUD</div>
+                            <h3 class="card-title">Skyline Horizon Penthouse</h3>
+                            <p class="card-location">📍 Southbank, Melbourne VIC</p>
+                            <div class="card-specs">
+                                <span>🛏 3 Beds</span>
+                                <span>🛁 2 Baths</span>
+                                <span>🚗 2 Cars</span>
+                                <span>📐 280 m²</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Property Card 3 -->
+                    <article class="property-card">
+                        <div class="card-image">
+                            <span class="card-badge">Auction</span>
+                            <div class="placeholder-img house-3"></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-price">Guide $4,200,000 AUD</div>
+                            <h3 class="card-title">Modern Minimalist Villa</h3>
+                            <p class="card-location">📍 New Farm, Brisbane QLD</p>
+                            <div class="card-specs">
+                                <span>🛏 5 Beds</span>
+                                <span>🛁 4 Baths</span>
+                                <span>🚗 3 Cars</span>
+                                <span>📐 680 m²</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Why Choose Us -->
+        <section id="about" class="stats-section">
+            <div class="container stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">$1.2B+</div>
+                    <div class="stat-label">Total Property Volume Sold</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Client Satisfaction Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Years of Industry Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">450+</div>
+                    <div class="stat-label">Premium Properties Handled</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lead Contact / Valuation Form -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <h2>Thinking of selling your property?</h2>
+                        <p>Get an instant, confidential market assessment and property valuation from our senior real estate advisors.</p>
+                        <ul class="contact-features">
+                            <li>✓ Detailed neighborhood sales analysis</li>
+                            <li>✓ Personalized marketing strategy</li>
+                            <li>✓ Zero-obligation consultation</li>
+                        </ul>
+                    </div>
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <h3>Request a Property Valuation</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Property Address" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Get Free Valuation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo"><span class="logo-mark">◇</span> Aura Estates</a>
+                <p>Australia’s premier luxury property sales agency specializing in residential and commercial investments.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#properties">Buy Property</a>
+                    <a href="#properties">Sell Property</a>
+                    <a href="#about">Agent Directory</a>
+                    <a href="#contact">Valuations</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Locations</h4>
+                    <a href="#">Sydney Coast</a>
+                    <a href="#">Melbourne CBD</a>
+                    <a href="#">Brisbane Riverside</a>
+                    <a href="#">Perth Heights</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p class="footer-contact-item">📍 Level 24, 100 Barangaroo Ave, Sydney NSW</p>
+                    <p class="footer-contact-item">📧 contact@auraestates.au</p>
+                    <p class="footer-contact-item">📞 +61 2 8000 9000</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Aura Estates Pty Ltd. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">REA Licensing</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
